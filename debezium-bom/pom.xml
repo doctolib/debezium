@@ -47,7 +47,7 @@
         <!-- Testing -->
         <version.junit>4.13.1</version.junit>
         <version.fest>1.4</version.fest>
-        <version.assertj>3.11.1</version.assertj>
+        <version.assertj>3.27.7</version.assertj>
         <version.jmh>1.21</version.jmh>
         <version.mockito>3.0.0</version.mockito>
         <version.awaitility>4.0.1</version.awaitility>
